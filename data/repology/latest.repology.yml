@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: exosphere
+  binname: exosphere
+  visiblename: exosphere
+  version: 3.0.4
+  origversion: 3.0.4-1
+  status: newest
+  summary: Patch reporting for remote Unix systems with a CLI and TUI
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: debian_14
   subrepo: forky/main
   srcname: exosphere
@@ -7,7 +19,7 @@
   visiblename: exosphere
   version: 3.0.2
   origversion: 3.0.2+dfsg-1
-  status: unique
+  status: outdated
   maintainers:
     - jesse@sney.ca
   categories:
@@ -21,7 +33,7 @@
   visiblename: exosphere
   version: 3.0.2
   origversion: 3.0.2+dfsg-1
-  status: unique
+  status: outdated
   maintainers:
     - jesse@sney.ca
   categories:
@@ -35,7 +47,7 @@
   visiblename: exosphere
   version: 3.0.2
   origversion: 3.0.2+dfsg-1
-  status: unique
+  status: outdated
   maintainers:
     - jesse@sney.ca
   categories:
@@ -49,7 +61,7 @@
   visiblename: exosphere
   version: 3.0.2
   origversion: 3.0.2+dfsg-1
-  status: unique
+  status: outdated
   maintainers:
     - jesse@sney.ca
   categories:
@@ -63,7 +75,7 @@
   visiblename: exosphere
   version: 3.0.2
   origversion: 3.0.2+dfsg-1
-  status: unique
+  status: outdated
   maintainers:
     - jesse@sney.ca
   categories:
@@ -77,7 +89,7 @@
   visiblename: exosphere
   version: 3.0.2
   origversion: 3.0.2+dfsg-1
-  status: unique
+  status: outdated
   maintainers:
     - jesse@sney.ca
   categories:
