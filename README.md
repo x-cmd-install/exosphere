@@ -47,21 +47,12 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 16 | 5 | 0 | 0 | 16 |
-| last60d | 2026-09-30 | 2 | 33 | 5 | 1 | 0 | 43 |
-| 90d | 2026-08-31 | 3 | 45 | 5 | 2 | 1 | 59 |
-| last180d | 2026-06-02 | 5 | 112 | 5 | 4 | 3 | 200 |
-| 360d | 2025-12-04 | 11 | 207 | 5 | 17 | 4 | 378 |
-| last720d | 2024-12-09 | 31 | 313 | 5 | 57 | 5 | 1126 |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/exosphere). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.0.2` | ⚠️ outdated |
-| Debian 14 | `3.0.2` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 16 | 5 | 0 | 0 | 11 |
+| last60d | 2026-10-01 | 2 | 33 | 5 | 1 | 0 | 39 |
+| 90d | 2026-09-01 | 3 | 45 | 5 | 2 | 1 | 53 |
+| last180d | 2026-06-03 | 5 | 112 | 5 | 4 | 3 | 185 |
+| 360d | 2025-12-05 | 11 | 207 | 5 | 17 | 4 | 375 |
+| last720d | 2024-12-10 | 31 | 313 | 5 | 57 | 5 | 1126 |
 
 ## Improve this data
 
@@ -72,4 +63,4 @@ Install metadata for exosphere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:44:27Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:43:25Z._
