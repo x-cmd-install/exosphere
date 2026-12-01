@@ -33,7 +33,7 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.0.4` (2026-10-24)
-- **Last commit**: 2026-11-17
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 313 · **Open PRs**: 5 · **Closed issues**: 57 · **Open issues**: 5 · **Commits**: 1126
+- **Releases**: 31 · **Merged PRs**: 318 · **Open PRs**: 0 · **Closed issues**: 57 · **Open issues**: 5 · **Commits**: 1131
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 16 | 5 | 0 | 0 | 11 |
-| last60d | 2026-10-01 | 2 | 33 | 5 | 1 | 0 | 39 |
-| 90d | 2026-09-01 | 3 | 45 | 5 | 2 | 1 | 53 |
-| last180d | 2026-06-03 | 5 | 112 | 5 | 4 | 3 | 185 |
-| 360d | 2025-12-05 | 11 | 207 | 5 | 17 | 4 | 375 |
-| last720d | 2024-12-10 | 31 | 313 | 5 | 57 | 5 | 1126 |
+| 30d | 2026-11-01 | 0 | 21 | 0 | 0 | 0 | 16 |
+| last60d | 2026-10-02 | 2 | 38 | 0 | 1 | 0 | 44 |
+| 90d | 2026-09-02 | 3 | 50 | 0 | 2 | 1 | 58 |
+| last180d | 2026-06-04 | 5 | 117 | 0 | 4 | 3 | 190 |
+| 360d | 2025-12-06 | 11 | 212 | 0 | 17 | 4 | 380 |
+| last720d | 2024-12-11 | 31 | 318 | 0 | 57 | 5 | 1131 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for exosphere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:43:25Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:19:18Z._
