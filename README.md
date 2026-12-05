@@ -37,7 +37,7 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 147 · **Forks**: 3 · **Open issues**: 62 · **Contributors**: 1
+- **Stars**: 147 · **Forks**: 2 · **Open issues**: 62 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 16 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 2 | 34 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-05 | 3 | 48 | 0 | 1 | 1 | 0 |
-| last180d | 2026-06-07 | 5 | 115 | 0 | 3 | 3 | 0 |
-| 360d | 2025-12-09 | 11 | 212 | 0 | 17 | 3 | 0 |
-| last720d | 2024-12-14 | 31 | 318 | 0 | 57 | 5 | 1131 |
+| 30d | 2026-11-05 | 0 | 16 | 0 | 0 | 0 | 16 |
+| last60d | 2026-10-06 | 2 | 34 | 0 | 1 | 0 | 44 |
+| 90d | 2026-09-06 | 3 | 47 | 0 | 1 | 1 | 58 |
+| last180d | 2026-06-08 | 5 | 114 | 0 | 3 | 3 | 190 |
+| 360d | 2025-12-10 | 11 | 212 | 0 | 17 | 3 | 380 |
+| last720d | 2024-12-15 | 31 | 318 | 0 | 57 | 5 | 1131 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for exosphere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:28:24Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:51:07Z._
