@@ -47,12 +47,12 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 15 | 4 | 0 | 0 | 8 |
-| last60d | 2026-10-16 | 2 | 34 | 4 | 0 | 0 | 30 |
-| 90d | 2026-09-16 | 4 | 49 | 4 | 1 | 0 | 58 |
-| last180d | 2026-06-18 | 6 | 107 | 4 | 3 | 3 | 136 |
-| 360d | 2025-12-20 | 12 | 215 | 4 | 17 | 3 | 344 |
-| last720d | 2024-12-25 | 32 | 323 | 4 | 57 | 5 | 1134 |
+| 30d | 2026-11-16 | 1 | 10 | 4 | 0 | 0 | 8 |
+| last60d | 2026-10-17 | 2 | 34 | 4 | 0 | 0 | 30 |
+| 90d | 2026-09-17 | 4 | 49 | 4 | 1 | 0 | 58 |
+| last180d | 2026-06-19 | 6 | 103 | 4 | 3 | 3 | 136 |
+| 360d | 2025-12-21 | 12 | 215 | 4 | 17 | 3 | 344 |
+| last720d | 2024-12-26 | 32 | 323 | 4 | 57 | 5 | 1134 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for exosphere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:35:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:33:33Z._
