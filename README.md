@@ -41,18 +41,18 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 327 · **Open PRs**: 0 · **Closed issues**: 57 · **Open issues**: 5 · **Commits**: 1138
+- **Releases**: 32 · **Merged PRs**: 327 · **Open PRs**: 5 · **Closed issues**: 57 · **Open issues**: 5 · **Commits**: 1138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 14 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-21 | 2 | 34 | 0 | 0 | 0 | 28 |
-| 90d | 2026-09-21 | 4 | 49 | 0 | 1 | 0 | 55 |
-| last180d | 2026-06-23 | 6 | 101 | 0 | 2 | 3 | 121 |
-| 360d | 2025-12-25 | 12 | 216 | 0 | 17 | 3 | 346 |
-| last720d | 2024-12-30 | 32 | 327 | 0 | 57 | 5 | 1138 |
+| 30d | 2026-11-21 | 1 | 14 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 2 | 34 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 4 | 49 | 5 | 1 | 0 | 0 |
+| last180d | 2026-06-24 | 6 | 99 | 5 | 2 | 3 | 0 |
+| 360d | 2025-12-26 | 12 | 216 | 5 | 17 | 3 | 0 |
+| last720d | 2024-12-31 | 32 | 327 | 5 | 57 | 5 | 1138 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for exosphere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:15Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:37:32Z._
