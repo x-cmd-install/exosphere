@@ -94,3 +94,15 @@
     - jesse@sney.ca
   categories:
     - universe/utils
+- repo: vaur
+  srcname: exosphere
+  binname: exosphere
+  visiblename: exosphere
+  version: 3.0.5
+  origversion: 3.0.5-1
+  status: newest
+  summary: Patch reporting for remote Unix systems with a CLI and TUI
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
