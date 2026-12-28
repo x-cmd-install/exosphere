@@ -41,27 +41,18 @@ Total: **29,648** lines of code across **132** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 328 · **Open PRs**: 1 · **Closed issues**: 57 · **Open issues**: 5 · **Commits**: 1139
+- **Releases**: 32 · **Merged PRs**: 328 · **Open PRs**: 2 · **Closed issues**: 57 · **Open issues**: 5 · **Commits**: 1139
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 10 | 1 | 0 | 0 | 8 |
-| last60d | 2026-10-28 | 1 | 31 | 1 | 0 | 0 | 24 |
-| 90d | 2026-09-28 | 3 | 48 | 1 | 1 | 0 | 56 |
-| last180d | 2026-06-30 | 6 | 87 | 1 | 2 | 3 | 107 |
-| 360d | 2026-01-01 | 12 | 214 | 1 | 17 | 3 | 334 |
-| last720d | 2025-01-06 | 32 | 328 | 1 | 57 | 5 | 1139 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/exosphere). **2** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.0.2` | ⚠️ outdated |
-| Debian 14 | `3.0.2` | ⚠️ outdated |
+| 30d | 2026-11-28 | 1 | 10 | 2 | 0 | 0 | 8 |
+| last60d | 2026-10-29 | 1 | 31 | 2 | 0 | 0 | 24 |
+| 90d | 2026-09-29 | 3 | 48 | 2 | 1 | 0 | 56 |
+| last180d | 2026-07-01 | 6 | 86 | 2 | 2 | 3 | 107 |
+| 360d | 2026-01-02 | 12 | 214 | 2 | 17 | 3 | 334 |
+| last720d | 2025-01-07 | 32 | 328 | 2 | 57 | 5 | 1139 |
 
 ## Improve this data
 
@@ -72,4 +63,4 @@ Install metadata for exosphere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:42:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:26:29Z._
